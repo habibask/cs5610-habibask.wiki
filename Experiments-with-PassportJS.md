@@ -1,4 +1,3 @@
-<p><h2>An Employee application with MongoDB, NodeJS and AngularJS</h2></p>
 <h2 class="black">Experiment-1 "User authentication with PassportJS"</h2>
 <p>
     In this experiment, the userlogin page is available in the login tab of the angular routing framework.
